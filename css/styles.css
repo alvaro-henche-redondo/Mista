@@ -1,0 +1,74 @@
+/* Estilos globales de Mista. Todas las páginas usan este archivo. */
+:root {
+  --tinta: #1b1745;
+  --azul: #2457c5;
+  --coral: #ff7a59;
+  --fondo: #ffffff;
+  --suave: #eef2fc;
+  --linea: #cfd6ea;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--tinta);
+  background: var(--fondo);
+}
+
+img { max-width: 100%; height: auto; }
+a { color: var(--azul); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
+h1, h2, h3 { line-height: 1.15; }
+h1 { font-size: clamp(2.2rem, 6vw, 4rem); margin: 0 0 1rem; }
+h2 { font-size: 1.8rem; }
+
+.contenedor { width: min(1100px, 100% - 2.5rem); margin-inline: auto; }
+.bloque { padding-block: 3.5rem; }
+.entrada { font-size: 1.25rem; max-width: 38rem; }
+.saltar { position: absolute; left: -999px; }
+.saltar:focus { left: 1rem; top: 1rem; background: var(--fondo); padding: .5rem; }
+
+/* Cabecera y menú */
+.cabecera { border-bottom: 1px solid var(--linea); }
+.cabecera-fila { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 2.5rem; padding-block: .9rem; }
+.marca { display: flex; align-items: center; gap: .6rem; font-size: 1.4rem; font-weight: 700; color: var(--tinta); text-decoration: none; }
+.menu ul { display: flex; gap: 1.4rem; list-style: none; margin: 0; padding: 0; }
+.menu a { color: var(--tinta); text-decoration: none; }
+.menu a:hover, .menu a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--coral); text-decoration-thickness: 3px; text-underline-offset: 6px; }
+.menu-boton { display: none; margin-left: auto; font: inherit; padding: .5rem 1rem; color: var(--tinta); background: var(--fondo); border: 1px solid var(--tinta); border-radius: 6px; }
+
+/* Portada */
+.portada { background: var(--suave); }
+.portada-fila { display: grid; grid-template-columns: 3fr 2fr; gap: 3rem; align-items: center; padding-block: 5rem; }
+.acciones { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; }
+.boton { display: inline-block; padding: .8rem 1.4rem; color: #fff; background: var(--tinta); border-radius: 6px; text-decoration: none; }
+.boton:hover { background: var(--azul); }
+
+/* Listas */
+.pasos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; padding-left: 1.2rem; }
+.pasos h3 { margin: 0; }
+.equipo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; list-style: none; padding: 0; }
+.equipo li { padding: 1.2rem; border: 1px solid var(--linea); border-radius: 6px; }
+.equipo strong { font-size: 1.25rem; }
+.equipo span { display: block; }
+
+.franja { background: var(--suave); }
+.beneficios { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem 3rem; }
+.beneficios h3, .beneficios p { margin: 0; }
+
+.pie { padding-block: 2rem; border-top: 1px solid var(--linea); font-size: .95rem; }
+
+@media (max-width: 900px) {
+  .portada-fila, .pasos, .equipo, .beneficios { grid-template-columns: 1fr; }
+  .portada-fila { padding-block: 3rem; }
+  /* Sin JavaScript el menú se ve siempre; con JavaScript se abre con el botón */
+  .menu { width: 100%; }
+  .menu ul { flex-direction: column; gap: 0; padding-top: .8rem; }
+  .menu a { display: block; padding: .6rem 0; }
+  .js .menu-boton { display: block; }
+  .js .menu:not(.abierto) { display: none; }
+}

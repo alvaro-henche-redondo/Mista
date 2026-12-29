@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Mista</title>
+  <meta name="description" content="Solicita una demo de Mista o cuéntanos tu duda.">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/contacto.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera-fila">
+      <a class="marca" href="../index.html" title="Volver al inicio"><img src="../images/logo.svg" alt="" width="44" height="28">Mista</a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav id="menu" class="menu" aria-label="Principal">
+        <ul>
+          <li><a href="producto.html">Producto</a></li>
+          <li><a href="startup.html">Startup</a></li>
+          <li><a href="equipo.html">Quiénes somos</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="socios.html">Socios</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="contenedor bloque contacto">
+      <div>
+        <h1>Hablemos</h1>
+        <p class="entrada">Pide una demo o pregúntanos lo que quieras. Cuanto más nos cuentes de tu marca, más útil será la respuesta.</p>
+        <h2>En la demo verás</h2>
+        <ul>
+          <li>Cómo analiza Mista el tono de tu marca.</li>
+          <li>Propuestas de imagen, vídeo y texto.</li>
+          <li>Cómo se corrigen, aprueban o descartan.</li>
+        </ul>
+        <p>Antes de escribir, quizá te sirvan los <a href="precios.html">planes y precios</a> o las <a href="faq.html">preguntas frecuentes</a>.</p>
+      </div>
+
+      <div>
+        <form id="formulario" class="formulario" method="post">
+          <p class="nota">Mista es una empresa ficticia: este formulario no envía ni guarda tus datos. Solo el campo de empresa es opcional.</p>
+
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" maxlength="80" required aria-describedby="error-nombre">
+            <p id="error-nombre" class="error"></p>
+          </div>
+
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" maxlength="120" required aria-describedby="error-correo">
+            <p id="error-correo" class="error"></p>
+          </div>
+
+          <div class="campo">
+            <label for="empresa">Empresa (opcional)</label>
+            <input id="empresa" name="empresa" type="text" autocomplete="organization" maxlength="80">
+          </div>
+
+          <div class="campo">
+            <label for="motivo">¿En qué te ayudamos?</label>
+            <select id="motivo" name="motivo" required aria-describedby="error-motivo">
+              <option value="">Elige una opción</option>
+              <option value="demo">Quiero una demo</option>
+              <option value="precios">Tengo dudas sobre los planes</option>
+              <option value="socios">Quiero colaborar con Mista</option>
+              <option value="otro">Otra cosa</option>
+            </select>
+            <p id="error-motivo" class="error"></p>
+          </div>
+
+          <div class="campo">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" minlength="10" maxlength="600" required aria-describedby="contador error-mensaje"></textarea>
+            <p id="contador" class="contador">Máximo 600 caracteres</p>
+            <p id="error-mensaje" class="error"></p>
+          </div>
+
+          <div class="campo">
+            <div class="casilla">
+              <input id="privacidad" name="privacidad" type="checkbox" required aria-describedby="error-privacidad">
+              <label for="privacidad">He leído y acepto la <a href="legal.html#privacidad">política de privacidad</a>.</label>
+            </div>
+            <p id="error-privacidad" class="error"></p>
+          </div>
+
+          <!-- El botón se activa desde contacto.js: sin JavaScript no hay nada que procese el formulario -->
+          <button class="boton" type="submit" disabled>Enviar mensaje</button>
+          <noscript><p class="nota">Activa JavaScript para usar el formulario.</p></noscript>
+        </form>
+
+        <div id="confirmacion" class="confirmacion" tabindex="-1" hidden>
+          <h2>Todo correcto<span id="confirmacion-nombre"></span></h2>
+          <p>En una empresa real, tu mensaje ya estaría en camino. Como Mista es ficticia, no se ha enviado ni guardado nada.</p>
+          <button id="otro-mensaje" class="boton" type="button">Escribir otro mensaje</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Mista es una empresa ficticia creada para un trabajo universitario.</p>
+      <p><a href="legal.html">Información legal</a></p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/contacto.js"></script>
+</body>
+</html>

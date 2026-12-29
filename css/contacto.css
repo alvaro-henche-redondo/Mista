@@ -1,0 +1,35 @@
+/* Estilos de contacto. Se carga después de styles.css y usa sus variables. */
+.contacto { display: grid; grid-template-columns: 2fr 3fr; gap: 4rem; align-items: start; }
+.contacto h2 { font-size: 1.4rem; }
+
+.formulario, .confirmacion { padding: 2rem; background: var(--suave); border-radius: 6px; }
+.nota { margin-top: 0; font-size: .95rem; }
+.campo { margin-bottom: 1.2rem; }
+.campo > label { display: block; margin-bottom: .3rem; font-weight: 600; }
+.campo > input, .campo > select, .campo > textarea {
+  width: 100%;
+  padding: .7rem .8rem;
+  font: inherit;
+  color: var(--tinta);
+  background: var(--fondo);
+  border: 1px solid #6f7898;
+  border-radius: 6px;
+}
+.campo textarea { resize: vertical; }
+.campo :focus-visible { outline: 3px solid var(--coral); outline-offset: 2px; }
+.campo [aria-invalid="true"] { border: 2px solid #b3261e; }
+.casilla { display: flex; gap: .7rem; align-items: flex-start; }
+.casilla input { flex: none; width: 1.25rem; height: 1.25rem; margin: .2rem 0 0; accent-color: var(--azul); }
+
+.error, .contador { margin: .3rem 0 0; font-size: .95rem; }
+.error { color: #b3261e; font-weight: 600; }
+.error:empty { display: none; }
+
+button.boton { font: inherit; border: 0; cursor: pointer; }
+button.boton:disabled { opacity: .5; cursor: not-allowed; }
+.confirmacion h2 { margin-top: 0; font-size: 1.8rem; }
+
+@media (max-width: 900px) {
+  .contacto { grid-template-columns: 1fr; gap: 2rem; }
+  .formulario, .confirmacion { padding: 1.25rem; }
+}

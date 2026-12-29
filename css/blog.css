@@ -1,0 +1,36 @@
+/* Estilos del blog. Se carga después de styles.css y usa sus variables. */
+.menu a[aria-current="true"] { text-decoration: underline; text-decoration-color: var(--coral); text-decoration-thickness: 3px; text-underline-offset: 6px; }
+
+.datos { margin: 0; font-size: .95rem; }
+
+/* Listado: el primer artículo ocupa todo el ancho */
+.lista-blog { display: grid; grid-template-columns: repeat(2, 1fr); gap: 3rem 2rem; margin-top: 2.5rem; }
+/* El enlace del título cubre toda la tarjeta, así también se puede pulsar la imagen */
+.entrada-blog { position: relative; }
+.entrada-blog h2 a::after { content: ""; position: absolute; inset: 0; }
+.entrada-blog:hover h2 a { color: var(--azul); text-decoration: underline; }
+.entrada-blog img { display: block; width: 100%; border-radius: 6px; margin-bottom: 1rem; }
+.entrada-blog h2 { margin: .3rem 0 .6rem; font-size: 1.5rem; }
+.entrada-blog h2 a { color: var(--tinta); text-decoration: none; }
+.destacada { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; }
+.destacada img { margin-bottom: 0; }
+.destacada h2 { font-size: 2rem; }
+
+/* Artículo */
+.articulo { max-width: 44rem; }
+.articulo h1 { font-size: clamp(2rem, 5vw, 2.9rem); }
+.articulo h2 { margin-top: 2.2rem; }
+.articulo li { margin-bottom: .5rem; }
+.articulo-imagen { display: block; width: 100%; border-radius: 6px; margin-block: 1.5rem 2rem; }
+.franja .articulo h2 { margin-top: 0; }
+.nota { font-size: .95rem; }
+.comparacion { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.comparacion figure { margin: 0; padding: 1.2rem; border: 1px solid var(--linea); border-radius: 6px; }
+.comparacion figcaption { font-weight: 700; }
+.comparacion p { margin: .4rem 0 0; }
+
+@media (max-width: 900px) {
+  .lista-blog, .destacada, .comparacion { grid-template-columns: 1fr; }
+  .destacada { gap: 1rem; }
+  .destacada h2 { font-size: 1.5rem; }
+}

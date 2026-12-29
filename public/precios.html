@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planes y precios | Mista</title>
+  <meta name="description" content="Planes, precios y modelo de negocio de Mista.">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/negocio.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera-fila">
+      <a class="marca" href="../index.html" title="Volver al inicio"><img src="../images/logo.svg" alt="" width="44" height="28">Mista</a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav id="menu" class="menu" aria-label="Principal">
+        <ul>
+          <li><a href="producto.html">Producto</a></li>
+          <li><a href="startup.html">Startup</a></li>
+          <li><a href="equipo.html">Quiénes somos</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="socios.html">Socios</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="contenedor bloque">
+      <h1>Planes y precios</h1>
+      <p class="entrada">Todos los planes incluyen el análisis de tu marca, la generación de contenido y la aprobación humana antes de publicar.</p>
+
+      <div class="periodo" role="group" aria-label="Periodo de pago">
+        <button type="button" data-periodo="mensual" aria-pressed="true">Pago mensual</button>
+        <button type="button" data-periodo="anual" aria-pressed="false">Pago anual</button>
+      </div>
+      <p>Con el pago anual pagas 10 meses y usas 12.</p>
+
+      <h2>Elige tu plan</h2>
+      <ul class="tarjetas">
+        <li>
+          <h3>Básico</h3>
+          <p>Para un negocio que lleva sus propias redes.</p>
+          <p class="precio" data-mensual="29 €/mes" data-anual="290 €/año">29 €/mes</p>
+          <ul>
+            <li>1 marca</li>
+            <li>2 redes sociales conectadas</li>
+            <li>30 piezas al mes</li>
+            <li>1 persona revisora</li>
+            <li>Informe mensual de estadísticas</li>
+          </ul>
+          <p><a class="boton" href="contacto.html">Pedir una demo</a></p>
+        </li>
+        <li>
+          <h3>Profesional</h3>
+          <p>Para pymes con una persona o un equipo de marketing.</p>
+          <p class="precio" data-mensual="79 €/mes" data-anual="790 €/año">79 €/mes</p>
+          <ul>
+            <li>3 marcas</li>
+            <li>5 redes sociales conectadas</li>
+            <li>120 piezas al mes</li>
+            <li>3 personas revisoras</li>
+            <li>Informe semanal con recomendaciones</li>
+          </ul>
+          <p><a class="boton" href="contacto.html">Pedir una demo</a></p>
+        </li>
+        <li>
+          <h3>Agencia</h3>
+          <p>Para agencias que gestionan varios clientes.</p>
+          <p class="precio" data-mensual="199 €/mes" data-anual="1990 €/año">199 €/mes</p>
+          <ul>
+            <li>10 marcas</li>
+            <li>Redes sociales sin límite</li>
+            <li>400 piezas al mes</li>
+            <li>10 personas revisoras</li>
+            <li>Informes separados por cliente</li>
+          </ul>
+          <p><a class="boton" href="contacto.html">Pedir una demo</a></p>
+        </li>
+      </ul>
+      <p class="nota">Precios ficticios, sin IVA. Un texto o una imagen cuenta como 1 pieza y un vídeo corto, como 5.</p>
+    </section>
+
+    <section class="franja">
+      <div class="contenedor bloque">
+        <h2>Cómo gana dinero Mista</h2>
+        <div class="beneficios">
+          <div><h3>Suscripción</h3><p>Es el ingreso principal. Cada cliente paga una cuota según las marcas y las piezas que necesita.</p></div>
+          <div><h3>Piezas adicionales</h3><p>Quien agote su plan puede comprar 20 piezas más por 20 €, sin cambiar de plan.</p></div>
+          <div><h3>Por qué hay un límite de piezas</h3><p>Cada generación tiene un coste para nosotros. El límite evita que un cliente cueste más de lo que paga.</p></div>
+          <div><h3>Por qué no hay plan gratuito</h3><p>Generar vídeo e imagen gratis sería caro. En su lugar ofrecemos una demo con tu marca.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Mista es una empresa ficticia creada para un trabajo universitario.</p>
+      <p><a href="legal.html">Información legal</a></p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/precios.js"></script>
+</body>
+</html>

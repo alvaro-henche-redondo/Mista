@@ -11,6 +11,15 @@ La idea viene de la Práctica 1, donde vimos que la IA ahorra tiempo pero tambi�
 - **Visión:** que usar IA en marketing sea algo normal, con una persona que responda del resultado.
 - **Objetivos del primer año:** llegar a los 112 clientes del punto de equilibrio, empezar por las pymes y no publicar ninguna pieza sin aprobar.
 
+## Mapa de navegación
+
+![Mapa de navegación de Mista](images/sitemap.svg)
+
+- **Tres niveles:** inicio, secciones y páginas de cada sección.
+- **Menú principal:** siete secciones, iguales en todas las páginas.
+- **Pie de página:** precios, información legal y mapa del sitio. Son páginas que se buscan en momentos concretos y alargarían demasiado el menú.
+- **Versión web:** `public/mapa.html` tiene el mismo mapa con enlaces.
+
 ## Modelo de negocio
 
 Mista cobra una suscripción según el número de marcas y de piezas de contenido al mes. Un texto o una imagen cuenta como 1 pieza y un vídeo corto, como 5.
@@ -60,6 +69,13 @@ Se han elegido empresas reales que cubren las partes que Mista necesitaría para
 - **Interés:** entender cómo se sostiene económicamente un producto de IA, en el que cada contenido generado tiene un coste.
 - **Por qué este rol:** une la parte técnica con la económica. Para fijar los precios hay que entender cómo funciona el producto y qué lo encarece, por ejemplo, que un vídeo consuma más que un texto.
 
+### Adrián López: UX/UI Lead (responsable de experiencia de usuario e interfaz)
+
+- **Responsabilidades:** hacer el mapa de navegación, revisar que las páginas sean coherentes y fáciles de usar y documentar las decisiones de diseño.
+- **Habilidades:** atención al detalle y orden, útiles para revisar muchas páginas y ver qué no encaja entre ellas. También explicar las cosas de forma sencilla.
+- **Interés:** fijarse en cómo usa la gente una web, si encuentra lo que busca y si funciona igual en el móvil.
+- **Por qué este rol:** cada uno hace sus propias páginas, así que hace falta alguien que mire la web entera como la vería un visitante.
+
 ## Descripción del trabajo realizado
 
 ### Reparto de tareas
@@ -93,3 +109,13 @@ Primero se subió la portada con el menú, el pie y los estilos comunes. Sobre e
 - **Versión móvil:** cinco columnas no caben en un teléfono. Por debajo de 900px el organigrama se convierte en una lista vertical.
 - **Tabla para las áreas:** cada fila relaciona un área, un responsable y una tarea, que es justo para lo que sirve `<table>`.
 - **CSS aparte:** estos estilos están en `startup.css` y usan los colores definidos en `styles.css`.
+
+### Decisiones de diseño de la interfaz
+
+- **Colores:** salen del logo. El coral y el azul representan la IA y las personas, y el azul oscuro, la zona donde se mezclan. Están definidos como variables en `styles.css`, así que se cambian en un solo sitio.
+- **Contraste:** el texto azul oscuro sobre blanco tiene un contraste de 16,7:1 y los enlaces azules, de 6,5:1. El mínimo de las pautas WCAG (nivel AA) para texto normal es 4,5:1.
+- **Coral solo como adorno:** sobre blanco se queda en 2,6:1, por eso no se usa para texto.
+- **Foco del teclado:** el borde que indica qué enlace o botón está seleccionado era coral y se veía poco. Ahora es azul, que supera el mínimo de 3:1 para elementos de la interfaz.
+- **Tipografía:** se usa la del sistema, que no hay que descargar.
+- **Móvil:** por debajo de 900px las columnas se reducen y el menú se abre con un botón.
+- **Precios en el pie:** no están en el menú y solo se llegaba a ellos desde algunas páginas. Ahora se puede entrar desde cualquiera.

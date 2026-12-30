@@ -1,0 +1,50 @@
+.texto {
+  max-width: 40rem;
+}
+
+.columnas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.columnas ul {
+  padding-left: 1.2rem;
+}
+
+.ejemplo {
+  max-width: 40rem;
+  padding: 0.5rem 1.5rem;
+  background: var(--fondo);
+  border: 1px solid var(--linea);
+  border-radius: 6px;
+}
+
+.plan {
+  padding: 0.5rem 1.5rem;
+  background: var(--fondo);
+  border: 1px solid var(--linea);
+  border-radius: 6px;
+}
+
+.precio {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.preguntas details {
+  max-width: 45rem;
+  border-bottom: 1px solid var(--linea);
+}
+
+.preguntas summary {
+  padding: 1rem 0;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .columnas {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,23 @@
+/* Estilos de socios, precios y legal. Usan los colores definidos en styles.css. */
+
+/* Tarjetas: caben tantas por fila como permita el ancho, con un mínimo de 280px */
+.tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 1.5rem; list-style: none; margin: 2rem 0; padding: 0; }
+.tarjetas > li { display: flex; flex-direction: column; padding: 1.5rem; border: 1px solid var(--linea); border-radius: 6px; }
+.tarjetas h2, .tarjetas h3 { margin: 0; font-size: 1.5rem; }
+.tarjetas p { margin: .6rem 0; }
+.tarjetas ul { margin: .6rem 0 1.2rem; padding-left: 1.2rem; }
+/* El enlace final queda abajo aunque las tarjetas tengan textos de distinta longitud */
+.tarjetas > li > p:last-child { margin-top: auto; }
+.tarjetas > li > .etiqueta { margin: 0 0 .3rem; font-size: .95rem; color: var(--azul); }
+.precio { font-size: 2rem; font-weight: 700; }
+.nota { padding: 1rem; background: var(--suave); border-radius: 6px; font-size: .95rem; }
+
+/* Selector mensual/anual: solo aparece si hay JavaScript */
+.periodo { display: none; }
+.js .periodo { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 2rem; }
+.periodo button { font: inherit; padding: .6rem 1.2rem; color: var(--tinta); background: var(--fondo); border: 1px solid var(--tinta); border-radius: 6px; cursor: pointer; }
+.periodo button[aria-pressed="true"] { color: #fff; background: var(--tinta); }
+
+/* Textos legales: líneas más cortas para leer mejor */
+.legal > * { max-width: 44rem; }
+.legal section { margin-top: 3rem; }

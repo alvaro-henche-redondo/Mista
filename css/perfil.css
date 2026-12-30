@@ -1,0 +1,11 @@
+/* Página personal: foto a la izquierda y texto a la derecha */
+.perfil { display: grid; grid-template-columns: 260px 1fr; gap: 3rem; align-items: start; }
+.perfil img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: var(--suave); border-radius: 6px; }
+.perfil h1 { margin-bottom: .5rem; }
+.perfil .rol { margin: 0 0 1.5rem; font-size: 1.25rem; color: var(--azul); }
+
+/* En móvil, la foto pasa arriba */
+@media (max-width: 700px) {
+  .perfil { grid-template-columns: 1fr; gap: 1.5rem; }
+  .perfil img { max-width: 260px; }
+}

@@ -1,0 +1,19 @@
+/* Estilos de mapa.html. Usan los colores definidos en styles.css. */
+.mapa, .mapa ul { list-style: none; margin: 0; padding: 0; }
+.mapa { margin-top: 2.5rem; }
+
+/* Nodos: el inicio y las secciones */
+.nodo { display: block; padding: .8rem 1rem; font-weight: 700; color: var(--tinta); background: var(--suave); border-radius: 6px; text-decoration: none; }
+.nodo:hover { text-decoration: underline; }
+.inicio { max-width: 240px; margin-inline: auto; text-align: center; color: #fff; background: var(--tinta); }
+
+/* Segundo nivel: cuatro columnas. La línea de arriba lo une con el inicio */
+.mapa .secciones { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem 1.5rem; margin-top: 2rem; padding-top: 2rem; border-top: 2px solid var(--linea); }
+.secciones::before { content: ""; position: absolute; left: 50%; top: -2rem; height: 2rem; border-left: 2px solid var(--linea); }
+
+/* Tercer nivel: páginas que cuelgan de una sección */
+.secciones ul { margin-left: 1rem; border-left: 2px solid var(--linea); }
+.secciones ul a { display: block; padding: .5rem 0 .5rem 1rem; }
+
+@media (max-width: 900px) { .mapa .secciones { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 500px) { .mapa .secciones { grid-template-columns: 1fr; gap: 1.2rem; } }

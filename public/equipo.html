@@ -7,6 +7,7 @@
   <meta name="description" content="Equipo y organigrama de Mista.">
   <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/startup.css">
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -32,22 +33,30 @@
   <main id="contenido">
     <section class="contenedor bloque">
       <h1>Quiénes somos</h1>
-      <ul class="equipo">
-        <li><strong>Henche</strong><span>CTO</span></li>
-        <li><strong>Ochoa</strong><span>CEO y COO</span></li>
-        <li><strong>Diego</strong><span>CPO</span></li>
-        <li><strong>Juan</strong><span>CMO</span></li>
-        <li><strong>Marcos</strong><span>CFO</span></li>
-        <li><strong>Adri</strong><span>UX/UI Lead</span></li>
-      </ul>
-    </section>
+      <p class="entrada">Seis personas y siete puestos. Pulsa en cada nombre para ver su página.</p>
 
+      <!-- Organigrama: una lista dentro de otra. La lista interior depende de Dani. -->
+      <ul class="organigrama">
+        <li>
+          <a class="puesto" href="dani.html"><strong>Dani Ochoa</strong><span>CEO y COO</span></a>
+          <ul>
+            <li><a class="puesto" href="alvaro.html"><strong>Álvaro Henche</strong><span>CTO</span></a></li>
+            <li><a class="puesto" href="diego.html"><strong>Diego Valverde</strong><span>CPO</span></a></li>
+            <li><a class="puesto" href="juan.html"><strong>Juan Moya</strong><span>CMO</span></a></li>
+            <li><a class="puesto" href="marcos.html"><strong>Marcos de la Mota</strong><span>CFO</span></a></li>
+            <li><a class="puesto" href="adrian.html"><strong>Adrián López</strong><span>UX/UI Lead</span></a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <p>Si quieres saber qué lleva cada área, está en <a href="startup.html">la página de la startup</a>.</p>
+    </section>
   </main>
 
   <footer class="pie">
     <div class="contenedor">
       <p>Mista es una empresa ficticia creada para un trabajo universitario.</p>
-      <p><a href="legal.html">Información legal</a></p>
+      <p class="pie-enlaces"><a href="precios.html">Planes y precios</a> <a href="legal.html">Información legal</a> <a href="mapa.html">Mapa del sitio</a></p>
     </div>
   </footer>
 

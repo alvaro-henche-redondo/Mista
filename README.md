@@ -49,7 +49,8 @@ Se han elegido empresas reales que cubren las partes que Mista necesitaría para
 ### Dani Ochoa: CEO y COO (director ejecutivo y de operaciones)
 
 - **Responsabilidades:** definir la misión, la visión y los objetivos, contar la historia del proyecto, hacer el organigrama y documentar el reparto del trabajo.
-- **Habilidades que pide el puesto:** explicar la empresa en pocas palabras y tener una visión de conjunto de lo que hace cada uno.
+- **Habilidades:** organización y liderazgo. También conoce bien la empresa en conjunto, no solo su parte.
+- **Interés:** es ambicioso y le gusta llevar la iniciativa y tomar decisiones, que es lo que piden estos dos puestos.
 - **Por qué los dos roles juntos:** hay siete puestos y somos seis. CEO y COO son los que mejor se combinan, porque los objetivos que marca uno son los que el otro tiene que repartir en tareas.
 
 ### Marcos de la Mota: CFO (director financiero)

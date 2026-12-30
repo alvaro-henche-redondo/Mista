@@ -16,7 +16,7 @@
   border-radius: 6px;
 }
 .campo textarea { resize: vertical; }
-.campo :focus-visible { outline: 3px solid var(--coral); outline-offset: 2px; }
+.campo :focus-visible { outline: 3px solid var(--azul); outline-offset: 2px; }
 .campo [aria-invalid="true"] { border: 2px solid #b3261e; }
 .casilla { display: flex; gap: .7rem; align-items: flex-start; }
 .casilla input { flex: none; width: 1.25rem; height: 1.25rem; margin: .2rem 0 0; accent-color: var(--azul); }

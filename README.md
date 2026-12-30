@@ -93,6 +93,13 @@ Se han elegido empresas reales que cubren las partes que Mista necesitaría para
 - **Interés:** le gustaría montar su propia empresa, y este puesto obliga a pensar qué necesita un cliente.
 - **Por qué este rol:** propuso los dos servicios de Mista, el contenido con IA y el análisis de redes.
 
+### Juan Moya: CMO (director de marketing)
+
+- **Responsabilidades:** escribir los artículos del blog, explicar cómo se usa la IA en marketing y qué límites tiene, y preparar el formulario de contacto para pedir una demo.
+- **Habilidades:** creatividad y comunicación, útiles para elegir los temas del blog y explicarlos de forma sencilla. El inglés ayuda a consultar fuentes originales, como la sentencia sobre el chatbot de Air Canada que cita el blog.
+- **Interés:** el marketing digital, las redes sociales y cómo consigue clientes un negocio por internet.
+- **Por qué este rol:** el blog atrae al visitante y el formulario lo convierte en un posible cliente. Tiene sentido que las dos partes las lleve la misma persona.
+
 ### Marcos de la Mota: CFO (director financiero)
 
 - **Responsabilidades:** definir los planes y precios, explicar el modelo de negocio, calcular el punto de equilibrio, seleccionar las empresas de la sección de socios y redactar los textos legales.

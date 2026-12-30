@@ -1,6 +1,9 @@
 # Mista
 Trabajo Fundamentos 26/27
 
+- **Web:** https://alvaro-henche-redondo.github.io/Mista/
+- **Repositorio:** https://github.com/alvaro-henche-redondo/Mista
+
 ## La startup
 
 Mista ofrece a las empresas contenido de marketing hecho con IA generativa (imágenes, vídeos y textos) y analiza las estadísticas de sus redes. Lo que la distingue es que nada se publica sin que lo apruebe una persona.
@@ -86,6 +89,13 @@ Se han elegido empresas reales que cubren las partes que Mista necesitaría para
 - **Interés:** es ambicioso y le gusta llevar la iniciativa y tomar decisiones, que es lo que piden estos dos puestos.
 - **Por qué los dos roles juntos:** hay siete puestos y somos seis. CEO y COO son los que mejor se combinan, porque los objetivos que marca uno son los que el otro tiene que repartir en tareas.
 
+### Álvaro Henche: CTO (director de tecnología)
+
+- **Responsabilidades:** crear el repositorio, publicar la web con GitHub Pages, hacer la portada, el menú y los estilos comunes, y revisar el conjunto antes de la entrega.
+- **Habilidades:** organización y revisión del trabajo. Ya había usado Git, GitHub, HTML y CSS, y viene de una FP de desarrollo de aplicaciones.
+- **Interés:** le gusta organizar y cuadrar las cosas, y comprobar que todo está completo.
+- **Por qué este rol:** las páginas de los demás se apoyan en una base común, así que hace falta alguien que la prepare y compruebe que todas las partes encajan.
+
 ### Diego Valverde: CPO (director de producto)
 
 - **Responsabilidades:** definir qué ofrece Mista, a quién va dirigido y qué problema resuelve, y preparar las preguntas frecuentes.
@@ -113,6 +123,31 @@ Se han elegido empresas reales que cubren las partes que Mista necesitaría para
 - **Habilidades:** atención al detalle y orden, útiles para revisar muchas páginas y ver qué no encaja entre ellas. También explicar las cosas de forma sencilla.
 - **Interés:** fijarse en cómo usa la gente una web, si encuentra lo que busca y si funciona igual en el móvil.
 - **Por qué este rol:** cada uno hace sus propias páginas, así que hace falta alguien que mire la web entera como la vería un visitante.
+
+## Tecnologías utilizadas
+
+| Tecnología | Para qué la hemos usado |
+|---|---|
+| HTML | Contenido y estructura de cada página, con etiquetas como `header`, `nav`, `main` y `footer`. |
+| CSS | Colores, tipografía y distribución. Las columnas están hechas con Grid y Flexbox, y con `@media` se adaptan al móvil. |
+| JavaScript | Menú del móvil, cambio entre precio mensual y anual, y validación del formulario. Todo se ejecuta en el navegador. |
+| Git y GitHub | Guardar el historial y juntar el trabajo de los seis en un mismo repositorio. |
+| GitHub Pages | Publicar la web directamente desde la rama `main`. |
+| Claude (IA) | Apoyo para preparar la base de la web, revisar el proyecto y redactar parte de la documentación. |
+
+### Decisiones técnicas
+
+- **Sin frameworks:** la web es pequeña y estática, así que basta con HTML, CSS y JavaScript.
+- **Rutas relativas:** GitHub Pages sirve la web dentro de `/Mista/`. Con rutas como `../css/styles.css` funciona igual en local y publicada.
+- **Hoja de estilos común:** los colores son variables de `styles.css`, así que un cambio se aplica a todas las páginas.
+- **Menú sin JavaScript:** si el script no carga, en el móvil el menú se ve siempre abierto y se puede seguir navegando.
+- **Formulario sin servidor:** comprueba los campos y muestra un mensaje, pero no envía ni guarda datos.
+
+### Qué hemos aprendido
+
+- A repartir una web en archivos para que varias personas trabajen a la vez.
+- A validar un formulario y a mostrar errores claros con JavaScript.
+- A usar Git en equipo: bajar los cambios de los demás antes de subir los propios.
 
 ## Descripción del trabajo realizado
 
@@ -157,3 +192,21 @@ Primero se subió la portada con el menú, el pie y los estilos comunes. Sobre e
 - **Tipografía:** se usa la del sistema, que no hay que descargar.
 - **Móvil:** por debajo de 900px las columnas se reducen y el menú se abre con un botón.
 - **Precios en el pie:** no están en el menú y solo se llegaba a ellos desde algunas páginas. Ahora se puede entrar desde cualquiera.
+
+## Problemas encontrados durante el desarrollo
+
+| Problema | Solución |
+|---|---|
+| Costó desarrollar algunas funciones, integrarlas en la web y asegurarnos de que todo tomaba forma correctamente. | Separar cada función en su propio archivo (`main.js`, `precios.js` y `contacto.js`) y hacer una revisión final del conjunto. |
+| El menú enlazaba a páginas que todavía no existían, porque la portada se subió antes que el resto. | Acordar los nombres de los archivos y comprobar todos los enlaces al final. |
+| A la página de precios solo se llegaba desde algunas páginas. | Añadirla al pie, que es común a toda la web. |
+| El borde que marca el foco del teclado se veía poco. | Cambiarlo de coral a azul, que tiene más contraste. |
+| Un commit de Álvaro no quedó enlazado a su cuenta de GitHub porque el correo de Git tenía dos cifras cambiadas. | Corregirlo con `git config user.email`. |
+| La dirección de la web daba error 404 porque GitHub Pages no estaba activado. | Activarlo en los ajustes del repositorio, con la rama `main` y la carpeta raíz. |
+
+## Conclusiones
+
+- **Producto:** Mista lleva a un servicio concreto lo que vimos en la Práctica 1: la IA ahorra tiempo, pero una persona tiene que revisar lo que se publica. Si fuera una empresa real, lo siguiente sería comprobar con clientes si los precios y los costes supuestos se sostienen.
+- **Trabajo en equipo:** repartir las páginas por roles permitió avanzar en paralelo. A cambio, hizo falta una revisión final para ver la web como un conjunto.
+- **Decisiones técnicas:** una base común de estilos y menú ayudó a que las páginas de seis personas parecieran de la misma empresa. Como el menú está copiado en cada página, cambiarlo obliga a editar todos los archivos. Es lo primero que mejoraríamos.
+- **Conocimientos:** hemos practicado HTML, CSS y JavaScript, el uso de Git en grupo y la publicación de una web con GitHub Pages.

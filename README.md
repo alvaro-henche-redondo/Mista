@@ -86,6 +86,13 @@ Se han elegido empresas reales que cubren las partes que Mista necesitaría para
 - **Interés:** es ambicioso y le gusta llevar la iniciativa y tomar decisiones, que es lo que piden estos dos puestos.
 - **Por qué los dos roles juntos:** hay siete puestos y somos seis. CEO y COO son los que mejor se combinan, porque los objetivos que marca uno son los que el otro tiene que repartir en tareas.
 
+### Diego Valverde: CPO (director de producto)
+
+- **Responsabilidades:** definir qué ofrece Mista, a quién va dirigido y qué problema resuelve, y preparar las preguntas frecuentes.
+- **Habilidades:** creatividad y facilidad para aportar ideas. Dar clases particulares también ayuda a explicar las cosas de forma sencilla.
+- **Interés:** le gustaría montar su propia empresa, y este puesto obliga a pensar qué necesita un cliente.
+- **Por qué este rol:** propuso los dos servicios de Mista, el contenido con IA y el análisis de redes.
+
 ### Marcos de la Mota: CFO (director financiero)
 
 - **Responsabilidades:** definir los planes y precios, explicar el modelo de negocio, calcular el punto de equilibrio, seleccionar las empresas de la sección de socios y redactar los textos legales.

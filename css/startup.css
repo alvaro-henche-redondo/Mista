@@ -1,0 +1,56 @@
+/* Estilos de startup.html y equipo.html. Usan los colores definidos en styles.css. */
+
+/* Misión y visión, una al lado de la otra */
+.mision { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 2.5rem; }
+.mision h2 { margin: 0; }
+.mision > div { padding-top: 1rem; border-top: 3px solid var(--coral); }
+
+.objetivos { max-width: 44rem; padding-left: 1.2rem; }
+.objetivos li { margin-bottom: .8rem; }
+
+/* Historia: la línea es el borde izquierdo de cada elemento */
+.historia { max-width: 44rem; list-style: none; padding: 0; }
+.historia li { position: relative; padding: 0 0 1.8rem 1.8rem; border-left: 2px solid var(--linea); }
+.historia li:last-child { padding-bottom: 0; }
+.historia h3, .historia p { margin: 0; }
+/* Punto de cada fecha, colocado encima de la línea */
+.historia li::before { content: ""; position: absolute; left: -8px; top: 4px; width: 14px; height: 14px; background: var(--coral); border-radius: 50%; }
+
+/* Tabla de áreas. Si no cabe en el móvil, se desplaza ella y no la página */
+.tabla { overflow-x: auto; margin-block: 1.5rem; }
+.tabla table { width: 100%; border-collapse: collapse; background: var(--fondo); }
+.tabla th, .tabla td { padding: .8rem 1rem; text-align: left; border: 1px solid var(--linea); }
+.tabla thead th { color: #fff; background: var(--tinta); }
+
+/* Organigrama */
+.organigrama, .organigrama ul { list-style: none; margin: 0; padding: 0; }
+.organigrama { margin-block: 2.5rem; }
+.puesto { display: block; padding: 1rem .6rem; text-align: center; color: var(--tinta); background: var(--fondo); border: 1px solid var(--linea); border-radius: 6px; text-decoration: none; }
+.puesto:hover { border-color: var(--azul); background: var(--suave); }
+.puesto strong, .puesto span { display: block; }
+.puesto span { color: var(--azul); }
+.organigrama > li > .puesto { max-width: 240px; margin-inline: auto; border: 2px solid var(--tinta); }
+
+/* Segundo nivel: cinco columnas iguales */
+.organigrama ul { position: relative; display: grid; grid-template-columns: repeat(5, 1fr); padding-top: 1.5rem; }
+.organigrama ul li { position: relative; padding: 1.5rem .5rem 0; border-top: 2px solid var(--linea); }
+/* Línea que baja desde el primer puesto */
+.organigrama ul::before { content: ""; position: absolute; top: 0; left: 50%; height: 1.5rem; border-left: 2px solid var(--linea); }
+/* Línea que baja hasta cada puesto */
+.organigrama ul li::before { content: ""; position: absolute; top: 0; left: 50%; height: 1.5rem; border-left: 2px solid var(--linea); }
+/* Tapa la media línea que sobra en los extremos */
+.organigrama ul li:first-child::after, .organigrama ul li:last-child::after { content: ""; position: absolute; top: -2px; width: 50%; height: 2px; background: var(--fondo); }
+.organigrama ul li:first-child::after { left: 0; }
+.organigrama ul li:last-child::after { right: 0; }
+
+@media (max-width: 900px) {
+  .mision { grid-template-columns: 1fr; gap: 1.5rem; }
+  .tabla table { font-size: .85rem; }
+  .tabla th, .tabla td { padding: .5rem; }
+
+  /* El organigrama pasa a ser una lista vertical con una línea a la izquierda */
+  .organigrama > li > .puesto { max-width: none; }
+  .organigrama ul { display: block; margin-left: 1rem; padding-top: 0; border-left: 2px solid var(--linea); }
+  .organigrama ul li { padding: 1rem 0 0 1.2rem; border-top: 0; }
+  .organigrama ul::before, .organigrama ul li::before, .organigrama ul li::after { display: none; }
+}

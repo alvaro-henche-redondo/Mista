@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa del sitio | Mista</title>
+  <meta name="description" content="Todas las páginas de la web de Mista y cómo se relacionan.">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/mapa.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera-fila">
+      <a class="marca" href="../index.html" title="Volver al inicio"><img src="../images/logo.svg" alt="" width="44" height="28">Mista</a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav id="menu" class="menu" aria-label="Principal">
+        <ul>
+          <li><a href="producto.html">Producto</a></li>
+          <li><a href="startup.html">Startup</a></li>
+          <li><a href="equipo.html">Quiénes somos</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="socios.html">Socios</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="contenedor bloque">
+      <h1>Mapa del sitio</h1>
+      <p class="entrada">Todas las páginas de Mista y de cuál depende cada una.</p>
+
+      <!-- Tres niveles de listas: inicio, secciones y páginas de cada sección -->
+      <nav aria-label="Mapa del sitio">
+        <ul class="mapa">
+          <li>
+            <a class="nodo inicio" href="../index.html">Inicio</a>
+            <ul class="secciones">
+              <li>
+                <a class="nodo" href="producto.html">Producto</a>
+                <ul>
+                  <li><a href="precios.html">Planes y precios</a></li>
+                </ul>
+              </li>
+              <li>
+                <a class="nodo" href="startup.html">Startup</a>
+              </li>
+              <li>
+                <a class="nodo" href="equipo.html">Quiénes somos</a>
+                <ul>
+                  <li><a href="dani.html">Dani Ochoa</a></li>
+                  <li><a href="alvaro.html">Álvaro Henche</a></li>
+                  <li><a href="diego.html">Diego Valverde</a></li>
+                  <li><a href="juan.html">Juan Moya</a></li>
+                  <li><a href="marcos.html">Marcos de la Mota</a></li>
+                  <li><a href="adrian.html">Adrián López</a></li>
+                </ul>
+              </li>
+              <li>
+                <a class="nodo" href="blog.html">Blog</a>
+                <ul>
+                  <li><a href="blog-precios.html">La IA se inventa precios</a></li>
+                  <li><a href="blog-tono.html">Que la IA escriba como tu marca</a></li>
+                  <li><a href="blog-avisar.html">Avisar de un anuncio con IA</a></li>
+                </ul>
+              </li>
+              <li>
+                <a class="nodo" href="socios.html">Socios</a>
+              </li>
+              <li>
+                <a class="nodo" href="faq.html">FAQ</a>
+              </li>
+              <li>
+                <a class="nodo" href="contacto.html">Contacto</a>
+              </li>
+              <li>
+                <a class="nodo" href="legal.html">Información legal</a>
+                <ul>
+                  <li><a href="legal.html#aviso">Aviso legal</a></li>
+                  <li><a href="legal.html#privacidad">Política de privacidad</a></li>
+                  <li><a href="legal.html#condiciones">Condiciones de uso</a></li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Mista es una empresa ficticia creada para un trabajo universitario.</p>
+      <p><a href="legal.html">Información legal</a></p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

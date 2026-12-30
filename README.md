@@ -1,6 +1,15 @@
 # Mista
 Trabajo Fundamentos 26/27
 
+## La startup
+
+Mista ofrece a las empresas contenido de marketing hecho con IA generativa (imágenes, vídeos y textos) y analiza las estadísticas de sus redes. Lo que la distingue es que nada se publica sin que lo apruebe una persona.
+
+La idea viene de la Práctica 1, donde vimos que la IA ahorra tiempo pero también se inventa precios y ofertas.
+
+- **Misión:** que una empresa pequeña pueda publicar contenido propio con frecuencia sin contratar una agencia y sabiendo siempre qué sale en su nombre.
+- **Visión:** que usar IA en marketing sea algo normal, con una persona que responda del resultado.
+- **Objetivos del primer año:** llegar a los 112 clientes del punto de equilibrio, empezar por las pymes y no publicar ninguna pieza sin aprobar.
 
 ## Modelo de negocio
 
@@ -37,9 +46,49 @@ Se han elegido empresas reales que cubren las partes que Mista necesitaría para
 
 ## Criterios de asignación de roles
 
+### Dani Ochoa: CEO y COO (director ejecutivo y de operaciones)
+
+- **Responsabilidades:** definir la misión, la visión y los objetivos, contar la historia del proyecto, hacer el organigrama y documentar el reparto del trabajo.
+- **Habilidades que pide el puesto:** explicar la empresa en pocas palabras y tener una visión de conjunto de lo que hace cada uno.
+- **Por qué los dos roles juntos:** hay siete puestos y somos seis. CEO y COO son los que mejor se combinan, porque los objetivos que marca uno son los que el otro tiene que repartir en tareas.
+
 ### Marcos de la Mota: CFO (director financiero)
 
 - **Responsabilidades:** definir los planes y precios, explicar el modelo de negocio, calcular el punto de equilibrio, seleccionar las empresas de la sección de socios y redactar los textos legales.
 - **Habilidades que aplica:** el cálculo y el razonamiento lógico que se trabajan en Ingeniería Informática, útiles para comparar planes, costes y márgenes. El inglés ayuda a consultar la documentación de las empresas del sector.
 - **Interés:** entender cómo se sostiene económicamente un producto de IA, en el que cada contenido generado tiene un coste.
 - **Por qué este rol:** une la parte técnica con la económica. Para fijar los precios hay que entender cómo funciona el producto y qué lo encarece, por ejemplo, que un vídeo consuma más que un texto.
+
+## Descripción del trabajo realizado
+
+### Reparto de tareas
+
+Cada uno se encarga de las páginas relacionadas con su puesto, además de su página personal. Así casi nunca tocamos dos personas el mismo archivo.
+
+| Integrante | Rol | Parte de la web |
+|---|---|---|
+| Álvaro Henche | CTO | Repositorio, GitHub Pages, `index.html`, menú, estilos comunes y primera versión del logo |
+| Dani Ochoa | CEO y COO | `startup.html` y organigrama de `equipo.html` |
+| Diego Valverde | CPO | Producto y preguntas frecuentes |
+| Juan Moya | CMO | Blog y contacto |
+| Marcos de la Mota | CFO | Precios, socios y textos legales |
+| Adrián López | UX/UI Lead | Sitemap y diseño de la interfaz |
+
+### Proceso
+
+Primero se subió la portada con el menú, el pie y los estilos comunes. Sobre esa base, cada uno añadió sus páginas con sus propios commits. Nos coordinamos por un grupo de WhatsApp.
+
+### Estructura del repositorio
+
+- `index.html`: portada, en la raíz para que GitHub Pages la encuentre.
+- `public/`: el resto de las páginas.
+- `css/`: `styles.css` es común a todas. Los demás archivos solo se cargan donde hacen falta.
+- `js/`: `main.js` abre el menú en el móvil. Precios y contacto tienen su propio script.
+- `images/`: logo, fotos e ilustraciones.
+
+### Decisiones de la página de la startup y el organigrama
+
+- **Organigrama con listas:** es una lista `<ul>` dentro de otra, igual que la jerarquía que representa. Las líneas son bordes de CSS, así que no hace falta ninguna imagen y los nombres se pueden pulsar.
+- **Versión móvil:** cinco columnas no caben en un teléfono. Por debajo de 900px el organigrama se convierte en una lista vertical.
+- **Tabla para las áreas:** cada fila relaciona un área, un responsable y una tarea, que es justo para lo que sirve `<table>`.
+- **CSS aparte:** estos estilos están en `startup.css` y usan los colores definidos en `styles.css`.

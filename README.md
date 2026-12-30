@@ -20,6 +20,30 @@ La idea viene de la Práctica 1, donde vimos que la IA ahorra tiempo pero tambi�
 - **Pie de página:** precios, información legal y mapa del sitio. Son páginas que se buscan en momentos concretos y alargarían demasiado el menú.
 - **Versión web:** `public/mapa.html` tiene el mismo mapa con enlaces.
 
+
+## Diseño del producto
+
+### Qué es Mista
+Mista ofrece dos servicios a empresas: analiza sus redes sociales con IA y crea contenido de marketing (imágenes, vídeos y textos) a partir de ese análisis. Nada se publica hasta que una persona lo aprueba.
+
+### Por qué hemos elegido este producto
+En la Práctica 1 trabajamos la IA generativa en el marketing. Una de las conclusiones fue que la IA ahorra tiempo, pero necesita supervisión humana. Con Mista hemos llevado esa idea a un servicio que podría contratar una empresa.
+
+### Problema que resuelve
+Muchas empresas pequeñas no tienen a una persona dedicada solo a las redes. Publican poco y no aprovechan sus estadísticas. Si usan una IA sin revisar el resultado, pueden acabar publicando precios u ofertas falsas.
+
+### Usuarios
+- **Restaurantes:** necesitan publicar menús y ofertas cada semana.
+- **Tiendas online:** necesitan saber qué anuncio les funciona mejor.
+- **Gimnasios:** necesitan mensajes distintos para socios nuevos y para los que han dejado de ir.
+
+### Propuesta de valor
+El contenido sale de los datos de cada empresa y siempre lo aprueba una persona de esa empresa.
+
+### Páginas de producto y preguntas frecuentes
+`producto.html` y `faq.html` usan la hoja común `styles.css` y una propia, `producto.css`, con los estilos que solo necesitan estas dos páginas. Las columnas están hechas con CSS Grid y pasan a una sola en pantallas de menos de 900px. En las preguntas hemos usado `details` y `summary` porque se abren y se cierran sin JavaScript.
+
+
 ## Modelo de negocio
 
 Mista cobra una suscripción según el número de marcas y de piezas de contenido al mes. Un texto o una imagen cuenta como 1 pieza y un vídeo corto, como 5.
